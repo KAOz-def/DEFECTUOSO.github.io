@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Defectuoso</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<img src="imagen/demos.png" width="200">
+
+<h1 class="glitch" data-text="DEFECTUOSO">DEFECTUOSO</h1>
+
+<nav>
+<button onclick="mostrar('historia')">historia</button>
+<button onclick="mostrar('musica')">musica</button>
+<button onclick="mostrar('letras')">letras</button>
+<button onclick="mostrar('redes')">redes</button>
+<button onclick="mostrar('galeria')">galeria</button>
+<button onclick="mostrar('guestbook')">guestbook</button>
+</nav>
+
+</header>
+
+
+<section id="historia" class="seccion">
+<h2>historia</h2>
+<p>
+Música nacida desde el rechazo, la soledad y el descaro.<br>
+Todo esto nació en la secundaria y apenas, 4 años despues, puede dar sus primeros pasos.<br>
+Todo hecho casi con cinta, si es que los sonidos pudiesen llevar, llevarian un pegote de cinta.<br>
+XD.
+</p>
+</section>
+
+
+<section id="musica" class="seccion oculto">
+
+<h2>demos</h2>
+
+<div class="player">
+
+<div class="playlist"></div>
+
+<div class="player-disc">
+
+<p class="track-name">selecciona una canción</p>
+
+<div class="disc"></div>
+
+<p class="tiempo">00:00 / 00:00</p>
+
+<input type="range" class="progreso" min="0" max="100" value="0">
+
+<div class="controls">
+<button class="play">▶</button>
+<button class="stop">■</button>
+</div>
+
+<a class="descargar" href="#" download>descargar</a>
+
+<audio class="audio-player"></audio>
+
+</div>
+</div>
+</section>
+
+
+<section id="letras" class="seccion oculto">
+<h2>letras y curiosidades</h2>
+
+<div class="letras-box">
+
+<h3 id="letra-titulo">selecciona una canción</h3>
+
+<p id="letra-texto">
+.
+</p>
+
+<h4>curiosidades</h4>
+
+<p id="curiosidad-texto">
+.
+</p>
+
+</div>
+</section>
+
+
+<section id="redes" class="seccion oculto">
+
+<h2>redes</h2>
+
+<p><a href="https://youtube.com/@d3f3ct01?si=vILh9jwXgJ3aMowE">youtube</a></p>
+<p><a href="https://soundcloud.com/aguilarordonezkanek?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing">soundcloud</a></p>
+<p><a href="https://www.instagram.com/defectuos01/">instagram</a></p>
+
+</section>
+
+
+<section id="galeria" class="seccion oculto">
+
+<h2>galeria</h2>
+
+<img src="imagen/demos.png" width="200">
+<img src="imagen/img5c.png" width="200">
+<img src="imagen/img2c.png" width="200">
+<img src="imagen/img1c.png" width="200">
+
+</section>
+
+
+<section id="guestbook" class="seccion oculto">
+
+<h2>guestbook</h2>
+
+<div class="guestbook-box">
+
+<form id="guestbook-form">
+
+<input type="text" id="gb-name" placeholder="tu nombre">
+
+<textarea id="gb-message" placeholder="tu mensaje"></textarea>
+
+<button type="submit">firmar</button>
+
+</form>
+
+<div id="guestbook-entries"></div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>-alma rota desde 2009-</p>
+
+</footer>
+
+
+<div class="noise"></div>
+<div class="crt"></div>
+<div class="fog"></div>
+
+
+<audio class="bg-music" loop>
+<source src="audio/breakback.mp3" type="audio/mpeg">
+</audio>
+
+<audio class="glitch-sound">
+<source src="audio/glitch.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
